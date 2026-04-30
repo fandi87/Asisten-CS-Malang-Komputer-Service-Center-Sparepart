@@ -1,4 +1,4 @@
-# 🔧 TechCare — Chatbot AI Customer Service
+# 🔧 Malang Komputer — Chatbot AI Customer Service
 **Service Laptop, MacBook, Printer, Komputer & Sparepart**  
 Dibangun dengan **Streamlit** + **Claude AI (Anthropic)**
 
